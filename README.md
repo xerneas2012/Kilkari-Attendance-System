@@ -19,13 +19,15 @@ These details describe the supplied database schema. They are not a claim that e
 
 ## Download
 
-The Windows distribution ZIP is intended to be attached to the project's **GitHub Releases** page. The release asset will be added after the package has completed its publication checks.
+A ZIP archive named `Kilkari Attendence.zip` is currently present in the repository root as an uploaded project artifact. It has **not** been independently runtime-verified or published as a GitHub Release, so it should not be treated as a verified production release.
 
-When available, download the ZIP from **Releases**, extract the entire folder, and launch Kilkari_Attendance_System.exe.
+The intended distribution location is the project's **GitHub Releases** page. A release asset should be published there only after the package has completed its validation checks.
 
-For the initial test, keep attendance.db in the same extracted folder as the executable. The application's exact runtime database-path behaviour has not yet been verified.
+When a verified release is available, download the ZIP from **Releases** and follow the release-specific installation instructions. Do not assume that the application's database-path behaviour or first-run setup has been verified.
 
 ## Package contents
+
+The intended Windows distribution package is documented as containing:
 
 | File | Purpose |
 |---|---|
@@ -34,6 +36,8 @@ For the initial test, keep attendance.db in the same extracted folder as the exe
 | CREDITS.txt | Developer attribution |
 | VERSION.txt | Distribution package version |
 | SHA256SUMS.txt | SHA-256 integrity hashes |
+
+The contents of the uploaded ZIP have not been independently revalidated as part of this repository review.
 
 ## Technical inspection
 
